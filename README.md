@@ -228,6 +228,8 @@ Check them out and take advantage of amazing free resources!
 | ScrumStudy | Free “Scrum Fundamentals Certified (SFC™)” training course & certification | [Link](https://www.scrumstudy.com/certification/scrum-fundamentals-certified) | Unlimited |
 | SkillFront | Free Certified Associate In Scrum Fundamentals™ (CASF™) | [Link](https://www.skillfront.com/CASF-Certified-Associate-In-Scrum-Fundamentals) | Unlimited |
 | Great Learning | Free Project Management course | [Link](https://www.mygreatlearning.com/academy/learn-for-free/courses/project-management) | Unlimited |
+| Simplilearn | Project Management Free Course with Certificate | [Link](https://www.simplilearn.com/free-pmp-beginner-course-skillup) | Unlimited |
+
 
 <p align="center"><a href="#table-of-contents">(back to top)</a></p>
 
