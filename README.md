@@ -195,6 +195,7 @@ Check them out and take advantage of amazing free resources!
 | Google Cloud Skills Boost | Security & Identity Fundamentals | [Link](https://www.cloudskillsboost.google/course_templates/770) | Unlimited |
 | Open Source Security Foundation | Developing Secure Software (LFD121) | [Link](https://training.linuxfoundation.org/training/developing-secure-software-lfd121/) | Unlimited |
 | IBM Training | IBM QRadar SIEM Foundation | [Link](https://www.ibm.com/training/learning-path/ibm-qradar-siem-foundation-694) | Unlimited |
+| Simplilearn | Free Cyber Security Course with Certificate Online | [Link](https://www.simplilearn.com/learn-cyber-security-basics-skillup) | 90 Days of Access |
 
 <p align="center"><a href="#table-of-contents">(back to top)</a></p>
 
