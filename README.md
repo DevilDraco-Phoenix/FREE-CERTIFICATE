@@ -276,5 +276,12 @@ Check them out and take advantage of amazing free resources!
 
 | Microsoft Learn | Free Microsoft Cloud Skills Challenges | [Link](https://learn.microsoft.com/en-us/users/cloudskillschallenge/) | Microsoft |
 
+| ATLASSIAN University | Jira Software Essentials Badge | https://university.atlassian.com/student/path/861300/activity/2832253
+ | Unlimited |
+ | Google Cloud | Google Cloud Fundamentals: Core Infrastructure | https://www.coursera.org/learn/gcp-fundamentals
+ | Unlimited |
+ | Google Cloud | Google Cloud Platform Big Data and Machine Learning Fundamentals | [https://www.coursera.org/learn/gcp-big-data-ml-fundamentals](https://www.coursera.org/learn/gcp-big-data-ml-fundamentals) | Unlimited |
+
+
 
 <p align="center"><a href="#table-of-contents">(back to top)</a></p>
