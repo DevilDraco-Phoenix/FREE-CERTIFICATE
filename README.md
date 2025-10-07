@@ -274,4 +274,7 @@ Check them out and take advantage of amazing free resources!
 | ATLASSIAN University | Confluence Fundamentals Badge | [Link](https://university.atlassian.com/student/path/861302/activity/2832257) | Unlimited |
 | ATLASSIAN University | Beginner's Guide to Agile in Jira Badge| [Link](https://university.atlassian.com/student/path/1113130-apply-agile-practices-to-manage-your-work) | Unlimited |
 
+| Microsoft Learn | Free Microsoft Cloud Skills Challenges | [Link](https://learn.microsoft.com/en-us/users/cloudskillschallenge/) | Microsoft |
+
+
 <p align="center"><a href="#table-of-contents">(back to top)</a></p>
