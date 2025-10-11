@@ -273,5 +273,6 @@ Check them out and take advantage of amazing free resources!
 | ProKanban.org | Free Kanban Flow Metrics assessment | [Link](https://prokanban.org/small-batch-certifications/) | Unlimited |
 | ATLASSIAN University | Confluence Fundamentals Badge | [Link](https://university.atlassian.com/student/path/861302/activity/2832257) | Unlimited |
 | ATLASSIAN University | Beginner's Guide to Agile in Jira Badge| [Link](https://university.atlassian.com/student/path/1113130-apply-agile-practices-to-manage-your-work) | Unlimited |
+| OCI | Oracle | Oracle Cloud Infrastructure 2025 Generative AI Professional | [Link](https://mylearn.oracle.com/ou/learning-path/become-an-oci-generative-ai-professional-2025/147863) | October 31, 2025 |
 
 <p align="center"><a href="#table-of-contents">(back to top)</a></p>
